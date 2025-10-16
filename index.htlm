@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Concesionario de Autos "El Veloz"</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #2c3e50;
+            color: #ecf0f1;
+            padding: 1rem 0;
+            text-align: center;
+        }
+        main {
+            width: 80%;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .car-container {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            padding: 20px;
+            overflow: hidden;
+        }
+        .car-container img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin-bottom: 15px;
+        }
+        .car-container h2 {
+            color: #2980b9;
+        }
+        .car-container label {
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        .car-container select {
+            padding: 5px;
+            border-radius: 3px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px 0;
+            background-color: #2c3e50;
+            color: #ecf0f1;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Concesionario de Autos "El Veloz"</h1>
+        <p>Encuentra el auto de tus sueños con los neumáticos perfectos para ti</p>
+    </header>
+
+    <main>
+        <div class="car-container">
+            <h2>Deportivo GT</h2>
+            <img src="URL_DE_IMAGEN_AUTO_DEPORTIVO" alt="Auto Deportivo GT Rojo">
+            <p>Un auto diseñado para la velocidad y la emoción. Su motor V8 y su diseño aerodinámico te dejarán sin aliento. Perfecto para los amantes de la adrenalina.</p>
+            <label for="neumaticos-deportivo">Elige tus neumáticos:</label>
+            <select id="neumaticos-deportivo" name="neumaticos-deportivo">
+                <option value="pista">Neumáticos de Pista (Alto Rendimiento)</option>
+                <option value="deportivos">Neumáticos Deportivos (Uso Diario)</option>
+                <option value="lluvia">Neumáticos para Lluvia</option>
+            </select>
+        </div>
+
+        <div class="car-container">
+            <h2>Sedán Familiar Confort</h2>
+            <img src="URL_DE_IMAGEN_AUTO_SEDAN" alt="Sedán Familiar Azul">
+            <p>El balance perfecto entre elegancia, espacio y seguridad para toda la familia. Equipado con la última tecnología para un viaje cómodo y seguro.</p>
+            <label for="neumaticos-sedan">Elige tus neumáticos:</label>
+            <select id="neumaticos-sedan" name="neumaticos-sedan">
+                <option value="confort">Neumáticos de Confort (Paseo Suave)</option>
+                <option value="todo-terreno-ligero">Neumáticos para Todo Clima</option>
+                <option value="ahorradores">Neumáticos Ahorradores de Combustible</option>
+            </select>
+        </div>
+
+        <div class="car-container">
+            <h2>Camioneta 4x4 Aventura</h2>
+            <img src="URL_DE_IMAGEN_AUTO_4X4" alt="Camioneta Todoterreno Verde">
+            <p>Conquista cualquier terreno con esta robusta camioneta 4x4. Ideal para aventuras fuera del camino, con una suspensión reforzada y gran capacidad de carga.</p>
+            <label for="neumaticos-4x4">Elige tus neumáticos:</label>
+            <select id="neumaticos-4x4" name="neumaticos-4x4">
+                <option value="todoterreno">Neumáticos Todoterreno (Off-Road)</option>
+                <option value="mixtos">Neumáticos Mixtos (Carretera y Terracería)</option>
+                <option value="carretera">Neumáticos para Carretera</option>
+            </select>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Concesionario "El Veloz"</p>
+    </footer>
+
+</body>
+</html>
